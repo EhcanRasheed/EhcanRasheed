@@ -5,7 +5,7 @@
 - 🚀 **Founder of [Hire-Craft](https://github.com/EhcanRasheed/hire-craft-showcase)**, an AI-powered hiring and interview platform (React, NestJS, PostgreSQL, Llama 3 via Groq)
 - 🧠 Currently going deeper into **system design** and **LLM application architecture**: RAG, agents, evaluation
 - 🛠️ I care about the parts that make software dependable: clean architecture, sensible data models, failure handling, and keeping AI cost and latency under control
-- 📫 Reach me on [LinkedIn](https://www.linkedin.com/in/ehsan-chaudhary-26800030b) or through my [portfolio](https://ehsan-five.vercel.app)
+- 📫 Reach me on [LinkedIn](https://www.linkedin.com/in/chaudhary-ehsan-rasheed-26800030b) or through my [portfolio](https://ehsan-five.vercel.app)
 
 ### Featured project
 
